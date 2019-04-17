@@ -50,7 +50,7 @@ chmod +x install.sh && \
 bash install.sh
 ```
 
-### 一些命令
+### docker-compose一些命令
 
 请在 docker-compose.yml 同目录下执行。
 
@@ -72,4 +72,17 @@ docker-compose down
 
 # 查看 logs
 docker-compose logs
+```
+### Docker 常用命令
+```
+docker images   #查看所有 docker 映像
+docker ps    #查看所有容器
+docker ps -a    #查看正在运行中的容器
+docker stop XXXX  #停止运行 xxxx 容器（xxxx 为容器 id 前 4 位）
+docker rmi image-name   #删除一个映像
+docker rmi -r $(docker images -q)   #删除所有映像
+docker rm $(docker ps -a -q)    #删除所有容器
+docker exec -it container-id bash   #进入容器
+exit    #退出容器
+ctrl+c    #退出当前容器并结束该容器
 ```
