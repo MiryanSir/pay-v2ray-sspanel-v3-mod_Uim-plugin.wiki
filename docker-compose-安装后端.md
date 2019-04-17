@@ -50,7 +50,7 @@ chmod +x install.sh && \
 bash install.sh
 ```
 
-### docker-compose常用命令
+### Docker-compose常用命令
 
 请在 docker-compose.yml 同目录下执行。
 
