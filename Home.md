@@ -26,6 +26,6 @@ Welcome to the v2ray-sspanel-v3-mod_Uim-plugin wiki!
 
 安装前请注意先行查看 [作为 SS 后端](https://github.com/MiryanSir/pay-v2ray-sspanel-v3-mod_Uim-plugin/wiki/%5B配置%5D-作为-SS-后端) 或 [作为 V2Ray 后端](https://github.com/MiryanSir/pay-v2ray-sspanel-v3-mod_Uim-plugin/wiki/%5B配置%5D-作为-V2Ray-后端) 使用，在前端面板添加好节点之后再进行后端的安装。
 
-[[推荐] docker 安装后端](https://github.com/MiryanSir/pay-v2ray-sspanel-v3-mod_Uim-plugin/wiki/docker-%E4%B8%A4%E7%A7%8D%E6%96%B9%E5%BC%8F%E5%AE%89%E8%A3%85%E5%90%8E%E7%AB%AF)
+[[推荐] docker 两种方式安装后端](https://github.com/MiryanSir/pay-v2ray-sspanel-v3-mod_Uim-plugin/wiki/docker-%E4%B8%A4%E7%A7%8D%E6%96%B9%E5%BC%8F%E5%AE%89%E8%A3%85%E5%90%8E%E7%AB%AF)
 
 [普通安装后端](https://github.com/MiryanSir/pay-v2ray-sspanel-v3-mod_Uim-plugin/wiki/普通安装后端)
