@@ -28,19 +28,7 @@ docker run -d --name=xxxx \
 webapi: -e usemysql=0  -e sspanel_url=https://xxxx.com -e key=NimaQu, 
 mysql: -e usemysql=1  -e MYSQLHOST="https://bing.com" -e MYSQLDBNAME="demo_dbname" -e MYSQLUSR="demo_user" -e MYSQLPASSWD="demo_dbpassword" -e MYSQLPORT=3306
 ```
-### Docker 常用命令
-```
-docker images   #查看所有 docker 映像
-docker ps    #查看所有容器
-docker ps -a    #查看正在运行中的容器
-docker stop XXXX  #停止运行 xxxx 容器（xxxx 为容器 id 前 4 位）
-docker rmi image-name   #删除一个映像
-docker rmi -r $(docker images -q)   #删除所有映像
-docker rm $(docker ps -a -q)    #删除所有容器
-docker exec -it container-id bash   #进入容器
-exit    #退出容器
-ctrl+c    #退出当前容器并结束该容器
-```
+
 ## Docker-compose 方式安装(方法二)
 **脚本支持：**
 
@@ -57,6 +45,19 @@ cd v2ray-agent && \
 curl https://raw.githubusercontent.com/rico93/pay-v2ray-sspanel-v3-mod_Uim-plugin/master/install.sh -o install.sh && \
 chmod +x install.sh && \
 bash install.sh
+```
+### Docker 常用命令
+```
+docker images   #查看所有 docker 映像
+docker ps    #查看所有容器
+docker ps -a    #查看正在运行中的容器
+docker stop XXXX  #停止运行 xxxx 容器（xxxx 为容器 id 前 4 位）
+docker rmi image-name   #删除一个映像
+docker rmi -r $(docker images -q)   #删除所有映像
+docker rm $(docker ps -a -q)    #删除所有容器
+docker exec -it container-id bash   #进入容器
+exit    #退出容器
+ctrl+c    #退出当前容器并结束该容器
 ```
 
 ### Docker-compose常用命令
