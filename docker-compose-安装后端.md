@@ -50,28 +50,22 @@ chmod +x install.sh && \
 bash install.sh
 ```
 
-### docker-compose一些命令
+### docker-compose常用命令
 
 请在 docker-compose.yml 同目录下执行。
 
 ```
-# 更新、拉取 image
-docker-compose pull
+docker-compose pull  # 更新、拉取 image
 
-# 创建并启动容器，加上 -d 后台运行
-docker-compose up
+docker-compose up   # 创建并启动容器，加上 -d 后台运行
 
-# 重启容器
-docker-compose restart
+docker-compose restart   # 重启容器
 
-# 停止容器
-docker-compose stop
+docker-compose stop   # 停止容器
 
-# 停止并删除容器
-docker-compose down
+docker-compose down   # 停止并删除容器
 
-# 查看 logs
-docker-compose logs
+docker-compose logs   # 查看 logs
 ```
 ### Docker 常用命令
 ```
