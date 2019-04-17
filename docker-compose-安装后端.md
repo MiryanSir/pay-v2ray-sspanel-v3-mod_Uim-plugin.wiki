@@ -20,9 +20,7 @@ systemctl enable docker  #设置开机自启
 ```
 curl -L https://github.com/docker/compose/releases/download/1.16.1/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose   #下载最新文件
 chmod +x /usr/local/bin/docker-compose     #添加可执行权限
-```
 方法二：
-```
 pip install docker-compose
 ```
 #### docker run 命令运行
