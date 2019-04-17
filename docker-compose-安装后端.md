@@ -11,8 +11,19 @@
 #### docker 方式安装
 首先安装docker
 ```
-curl -fsSL https://get.docker.com -o get-docker.sh  && \
-bash get-docker.sh
+docker version > /dev/null || curl -fsSL get.docker.com | bash 
+service docker restart 
+systemctl enable docker  #设置开机自启
+```
+再安装 docker compose(二选一)
+方法一：
+```
+curl -L https://github.com/docker/compose/releases/download/1.16.1/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose   #下载最新文件
+chmod +x /usr/local/bin/docker-compose     #添加可执行权限
+```
+方法二：
+```
+pip install docker-compose
 ```
 #### docker run 命令运行
 
