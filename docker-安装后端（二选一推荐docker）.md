@@ -1,6 +1,4 @@
-
-### 执行以下命令安装
-#### docker 方式安装
+### 准备工作
 首先安装docker
 ```
 docker version > /dev/null || curl -fsSL get.docker.com | bash 
@@ -15,7 +13,7 @@ chmod +x /usr/local/bin/docker-compose     #添加可执行权限
 方法二：
 pip install docker-compose
 ```
-#### docker run 命令运行
+#### Docker 方式安装(方法一)
 
 ```
 docker run -d --name=xxxx \
@@ -43,7 +41,7 @@ docker exec -it container-id bash   #进入容器
 exit    #退出容器
 ctrl+c    #退出当前容器并结束该容器
 ```
-#### docker-compose 方式安装
+#### Docker-compose 方式安装(方法二)
 **脚本支持：**
 
 - 查看 log
