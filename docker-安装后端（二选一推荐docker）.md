@@ -1,11 +1,3 @@
-这里一直保持最新版。
-
-**脚本支持：**
-
-- 查看 log
-- 拉取、更新 image
-- 更新 docker-compose.yml
-- 安装 docker、docker-compose
 
 ### 执行以下命令安装
 #### docker 方式安装
@@ -38,8 +30,27 @@ docker run -d --name=xxxx \
 webapi: -e usemysql=0  -e sspanel_url=https://xxxx.com -e key=NimaQu, 
 mysql: -e usemysql=1  -e MYSQLHOST="https://bing.com" -e MYSQLDBNAME="demo_dbname" -e MYSQLUSR="demo_user" -e MYSQLPASSWD="demo_dbpassword" -e MYSQLPORT=3306
 ```
-
+### Docker 常用命令
+```
+docker images   #查看所有 docker 映像
+docker ps    #查看所有容器
+docker ps -a    #查看正在运行中的容器
+docker stop XXXX  #停止运行 xxxx 容器（xxxx 为容器 id 前 4 位）
+docker rmi image-name   #删除一个映像
+docker rmi -r $(docker images -q)   #删除所有映像
+docker rm $(docker ps -a -q)    #删除所有容器
+docker exec -it container-id bash   #进入容器
+exit    #退出容器
+ctrl+c    #退出当前容器并结束该容器
+```
 #### docker-compose 方式安装
+**脚本支持：**
+
+- 查看 log
+- 拉取、更新 image
+- 更新 docker-compose.yml
+- 安装 docker、docker-compose
+
 安装过程中请根据提示提供信息
 
 ```
@@ -51,7 +62,6 @@ bash install.sh
 ```
 
 ### Docker-compose常用命令
-
 请在 docker-compose.yml 同目录下执行。
 
 ```
@@ -66,17 +76,4 @@ docker-compose stop   # 停止容器
 docker-compose down   # 停止并删除容器
 
 docker-compose logs   # 查看 logs
-```
-### Docker 常用命令
-```
-docker images   #查看所有 docker 映像
-docker ps    #查看所有容器
-docker ps -a    #查看正在运行中的容器
-docker stop XXXX  #停止运行 xxxx 容器（xxxx 为容器 id 前 4 位）
-docker rmi image-name   #删除一个映像
-docker rmi -r $(docker images -q)   #删除所有映像
-docker rm $(docker ps -a -q)    #删除所有容器
-docker exec -it container-id bash   #进入容器
-exit    #退出容器
-ctrl+c    #退出当前容器并结束该容器
 ```
