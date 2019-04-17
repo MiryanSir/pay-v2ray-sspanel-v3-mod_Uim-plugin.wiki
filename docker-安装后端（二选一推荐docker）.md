@@ -1,11 +1,11 @@
-### 准备工作
-首先安装docker
+## 准备工作
+### 首先安装Docker
 ```
 docker version > /dev/null || curl -fsSL get.docker.com | bash 
 service docker restart 
 systemctl enable docker  #设置开机自启
 ```
-再安装 docker compose(二选一)
+### 再安装 Docker compose(二选一)
 ```
 方法一：
 curl -L https://github.com/docker/compose/releases/download/1.16.1/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose   #下载最新文件
@@ -13,7 +13,7 @@ chmod +x /usr/local/bin/docker-compose     #添加可执行权限
 方法二：
 pip install docker-compose
 ```
-#### Docker 方式安装(方法一)
+## Docker 方式安装(方法一)
 
 ```
 docker run -d --name=xxxx \
@@ -41,7 +41,7 @@ docker exec -it container-id bash   #进入容器
 exit    #退出容器
 ctrl+c    #退出当前容器并结束该容器
 ```
-#### Docker-compose 方式安装(方法二)
+## Docker-compose 方式安装(方法二)
 **脚本支持：**
 
 - 查看 log
